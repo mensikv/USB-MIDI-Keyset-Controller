@@ -11,4 +11,5 @@ Wonderful USB MIDI Keyset Controller from Adafruit (https://learn.adafruit.com/m
 - upload the boot.py and code.py to the board
 - play (kids are using it together with Android tablet and https://dotpiano.com/ )
 
-
+![USB MIDI Keyset Controller](https://github.com/mensikv/USB-MIDI-Keyset-Controller/blob/main/img/usb-midi-keyset-controller-04.jpg?raw=true)
+           
